@@ -1,0 +1,18 @@
+{
+  "raw_rows": 340249,
+  "raw_rows_utc": 102224,
+  "city_rows_changed": 102359,
+  "city_spellings_before": 13,
+  "city_spellings_after": 4,
+  "duplicate_rows_removed": 3702,
+  "duplicate_order_ids": 3702,
+  "test_rows_in_deduped": 900,
+  "test_rows_raw": 917,
+  "refund_rows": 10005,
+  "cancelled_rows_removed": 8661,
+  "delivered_orders_clean": 316981,
+  "refunded_orders": 10005,
+  "nights_since_launch": 56,
+  "store_nights_total": 896,
+  "store_nights_with_no_orders": 0
+}

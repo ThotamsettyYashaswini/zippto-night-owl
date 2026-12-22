@@ -1,0 +1,250 @@
+{
+  "buildup": {
+    "Day": {
+      "gmv": 575.3,
+      "discount": 11.73,
+      "goods_margin": 123.99,
+      "delivery_fee": 15.0,
+      "net_revenue": 138.99,
+      "rider_cost": 34.81,
+      "packaging_cost": 7.0,
+      "night_store_cost": 0.0,
+      "contribution": 97.17,
+      "orders": 144383
+    },
+    "Night": {
+      "gmv": 475.08,
+      "discount": 10.84,
+      "goods_margin": 102.13,
+      "delivery_fee": 11.58,
+      "net_revenue": 113.71,
+      "rider_cost": 58.0,
+      "packaging_cost": 7.0,
+      "night_store_cost": 70.23,
+      "contribution": -21.52,
+      "orders": 29343
+    }
+  },
+  "city_band": [
+    {
+      "city": "Bengaluru",
+      "band": "Day",
+      "orders": 48679,
+      "aov": 574.42,
+      "net_rev": 138.8,
+      "rider": 34.81,
+      "store": 0.0,
+      "margin": 96.98,
+      "var_margin": 96.98,
+      "total_margin": 4721095.36
+    },
+    {
+      "city": "Bengaluru",
+      "band": "Night",
+      "orders": 10070,
+      "aov": 477.32,
+      "net_rev": 114.39,
+      "rider": 58.0,
+      "store": 51.16,
+      "margin": -1.77,
+      "var_margin": 49.39,
+      "total_margin": -17815.72
+    },
+    {
+      "city": "Gurugram",
+      "band": "Day",
+      "orders": 25770,
+      "aov": 577.5,
+      "net_rev": 139.44,
+      "rider": 34.81,
+      "store": 0.0,
+      "margin": 97.63,
+      "var_margin": 97.63,
+      "total_margin": 2515802.12
+    },
+    {
+      "city": "Gurugram",
+      "band": "Night",
+      "orders": 5239,
+      "aov": 471.39,
+      "net_rev": 112.68,
+      "rider": 58.0,
+      "store": 98.34,
+      "margin": -50.65,
+      "var_margin": 47.68,
+      "total_margin": -265379.95
+    },
+    {
+      "city": "Hyderabad",
+      "band": "Day",
+      "orders": 25581,
+      "aov": 575.15,
+      "net_rev": 138.94,
+      "rider": 34.8,
+      "store": 0.0,
+      "margin": 97.14,
+      "var_margin": 97.14,
+      "total_margin": 2484849.01
+    },
+    {
+      "city": "Hyderabad",
+      "band": "Night",
+      "orders": 5061,
+      "aov": 478.21,
+      "net_rev": 114.65,
+      "rider": 58.0,
+      "store": 101.8,
+      "margin": -52.14,
+      "var_margin": 49.65,
+      "total_margin": -263896.17
+    },
+    {
+      "city": "Mumbai",
+      "band": "Day",
+      "orders": 44353,
+      "aov": 575.08,
+      "net_rev": 138.96,
+      "rider": 34.82,
+      "store": 0.0,
+      "margin": 97.14,
+      "var_margin": 97.14,
+      "total_margin": 4308567.26
+    },
+    {
+      "city": "Mumbai",
+      "band": "Night",
+      "orders": 8973,
+      "aov": 472.94,
+      "net_rev": 113.01,
+      "rider": 58.0,
+      "store": 57.42,
+      "margin": -9.41,
+      "var_margin": 48.01,
+      "total_margin": -84421.58
+    }
+  ],
+  "hour_band": [
+    {
+      "hour_band": "00-04 Night",
+      "orders": 29343,
+      "margin": -21.52,
+      "var_margin": 48.71,
+      "aov": 475.08
+    },
+    {
+      "hour_band": "06-12 Morning",
+      "orders": 30545,
+      "margin": 97.61,
+      "var_margin": 97.61,
+      "aov": 573.51
+    },
+    {
+      "hour_band": "12-18 Afternoon",
+      "orders": 49634,
+      "margin": 98.42,
+      "var_margin": 98.42,
+      "aov": 577.25
+    },
+    {
+      "hour_band": "18-22 Evening",
+      "orders": 49548,
+      "margin": 97.77,
+      "var_margin": 97.77,
+      "aov": 574.4
+    },
+    {
+      "hour_band": "22-24 Late",
+      "orders": 14656,
+      "margin": 90.02,
+      "var_margin": 90.02,
+      "aov": 575.48
+    }
+  ],
+  "breakeven": {
+    "night_orders": 29343,
+    "store_nights": 896,
+    "orders_per_store_night": 32.74888392857143,
+    "variable_margin_per_night_order": 48.70962650035784,
+    "breakeven_orders_per_store_night": 47.21859240663862,
+    "total_night_contribution_inr": -631513.4296,
+    "total_store_cost": 2060800.0
+  },
+  "orders_per_store_night_by_city": {
+    "Bengaluru": 45.0,
+    "Gurugram": 23.4,
+    "Hyderabad": 22.6,
+    "Mumbai": 40.1
+  },
+  "var_margin_by_city_night": {
+    "Bengaluru": 49.39,
+    "Gurugram": 47.68,
+    "Hyderabad": 49.65,
+    "Mumbai": 48.01
+  },
+  "refund_adjusted_margin": {
+    "night": -24.363325195106157,
+    "day": 94.88292634312904
+  },
+  "exp_variable_margin": {
+    "control": {
+      "var": 61.98528149238354,
+      "fee": 25.0,
+      "orders": 13589,
+      "var_per_user": 40.298439871782605
+    },
+    "free_delivery": {
+      "var": 37.25838391519614,
+      "fee": 0.0,
+      "orders": 15754,
+      "var_per_user": 27.821053189875816
+    }
+  },
+  "forecast_backtest": {
+    "pred": [
+      3765.75,
+      3765.75,
+      3765.75,
+      3765.75
+    ],
+    "actual": [
+      3538,
+      3637,
+      3567,
+      3538
+    ],
+    "mape_pct": 5.496605009167723
+  },
+  "weekly_night_orders": {
+    "1": 3946,
+    "2": 3766,
+    "3": 3791,
+    "4": 3560,
+    "5": 3538,
+    "6": 3637,
+    "7": 3567,
+    "8": 3538
+  },
+  "weekly_trend_orders_per_week": -51.60714285714259,
+  "forecast_weeks": {
+    "9": {
+      "forecast": 3570.0,
+      "low": 3274.9352447343126,
+      "high": 3865.0647552656874
+    },
+    "10": {
+      "forecast": 3570.0,
+      "low": 3274.9352447343126,
+      "high": 3865.0647552656874
+    },
+    "11": {
+      "forecast": 3570.0,
+      "low": 3274.9352447343126,
+      "high": 3865.0647552656874
+    },
+    "12": {
+      "forecast": 3570.0,
+      "low": 3274.9352447343126,
+      "high": 3865.0647552656874
+    }
+  }
+}
