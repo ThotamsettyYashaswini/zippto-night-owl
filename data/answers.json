@@ -1,0 +1,53 @@
+{
+  "Q1": 316981,
+  "Q2": {
+    "Bengaluru": 32123771.74,
+    "Mumbai": 29164027.49,
+    "Gurugram": 17017372.66,
+    "Hyderabad": 16815852.52
+  },
+  "Q3": 16.89,
+  "Q4": {
+    "Day": 575.3,
+    "Night": 475.08
+  },
+  "Q5": {
+    "Day": 66.58,
+    "Night": 80.31
+  },
+  "Q6": {
+    "Night": -21.52,
+    "Day": 97.17
+  },
+  "Q6_empty_store_night_cost": 0.0,
+  "Q7_table": {
+    "Hyderabad": -52.14,
+    "Gurugram": -50.65,
+    "Mumbai": -9.41,
+    "Bengaluru": -1.77
+  },
+  "Q7": "Hyderabad",
+  "Q8": 85.72,
+  "Q8_customers": 8968,
+  "Q9": {
+    "Day": 1.81,
+    "Night": 2.72
+  },
+  "Q10": 3702,
+  "Q11": 102224,
+  "Q12": {
+    "per_user": {
+      "control": 0.6501,
+      "free_delivery": 0.7467
+    },
+    "lift_pct": 14.85,
+    "users": {
+      "free_delivery": 21098,
+      "control": 20902
+    },
+    "night_orders": {
+      "control": 13589,
+      "free_delivery": 15754
+    }
+  }
+}
